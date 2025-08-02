@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>My Portfolio</h1>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><button id="theme-toggle">Toggle Theme</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home">
+    <h2>Welcome!</h2>
+    <form action="/upload-image" method="post" enctype="multipart/form-data">
+  <label for="photo-upload">Select a photo:</label>
+  <input type="file" id="photo-upload" name="photo" accept="image/*">
+  <button type="submit">Upload Photo</button>
+</form>
+    <div class="intro">
+      <img src="my-photo.jpg" alt="My Photo" class="profile-photo" />
+      <p>Hello! I'm a web developer passionate about building responsive and user-friendly websites.</p>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I specialize in front-end development, with experience in HTML, CSS, JavaScript, and modern frameworks.</p>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <ul>
+      <li>Portfolio Website</li>
+      <li>Weather App</li>
+      <li>To-Do List</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form>
+      <input type="text" placeholder="N.udhayakumar" required />
+      <input type="email" placeholder="udhayakumar.n.20@gmail.com" required />
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 My Portfolio</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
